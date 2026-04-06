@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Kalkulator Bagi</string>
+    <string name="hint_angka_pertama">Angka Pertama</string>
+    <string name="hint_angka_kedua">Angka Kedua</string>
+    <string name="btn_bagi">Bagi</string>
+    <string name="hasil_default">Hasil: </string>
+    <string name="error_nol">Angka pembagi tidak boleh 0!</string>
+    <string name="error_input_invalid">Input harus angka valid!</string>
+    <string name="error_kosong">Isi kedua angka terlebih dahulu!</string>
+</resources>
